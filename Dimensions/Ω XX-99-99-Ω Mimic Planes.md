@@ -229,7 +229,7 @@ These responsibilities are applications of existing TRUE institutional roles.
 - Containment Cartographers: Independently assess and contain suspected predatory realities.
 - Curator: Resolve classification and authorize restricted access.
 
-## 13. Gaps and Audit
+## 13. Explorer Gaps 
 - GAP-01: Undefined units, domains, and bounds for model variables.
 - GAP-02: No formal relationship between emotional production and harvested Essence.
 - GAP-03: No quantified digestion rate or remaining-mass evolution.
